@@ -1,5 +1,4 @@
-package com.example.mascotaapp  // Ajusta a tu paquete real (el que ves en el error: com.example.Mascotaapp)
-
+package com.example.mascotaapp
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -23,7 +22,6 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            // No uses un tema personalizado, usa MaterialTheme por defecto
             PantallaMascota()
         }
     }
@@ -32,7 +30,6 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun PantallaMascota() {
     Box(modifier = Modifier.fillMaxSize()) {
-        // Imagen de fondo (cambia "mascota_fondo" por el nombre de TU imagen sin extensión)
         Image(
             painter = painterResource(id = R.drawable.raph),
             contentDescription = "Fondo de mascota",
